@@ -398,3 +398,6 @@
 [submodule "plugins/decky-ssh"]
 	path = plugins/decky-ssh
 	url = https://github.com/nicholasyoannou/decky-ssh-switch.git
+[submodule "plugins/huawei-buds-control"]
+	path = plugins/huawei-buds-control
+	url = https://github.com/erentomurcuk/huawei-buds-control-decky.git
