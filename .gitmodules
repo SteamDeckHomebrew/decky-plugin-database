@@ -398,3 +398,6 @@
 [submodule "plugins/decky-ssh"]
 	path = plugins/decky-ssh
 	url = https://github.com/nicholasyoannou/decky-ssh-switch.git
+[submodule "plugins/RootlessDictation"]
+	path = plugins/RootlessDictation
+	url = https://github.com/nevergiveup777/rootless-dictation.git
