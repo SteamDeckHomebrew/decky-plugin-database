@@ -398,3 +398,6 @@
 [submodule "plugins/decky-ssh"]
 	path = plugins/decky-ssh
 	url = https://github.com/nicholasyoannou/decky-ssh-switch.git
+[submodule "plugins/decomp-buddy"]
+	path = plugins/decomp-buddy
+	url = https://github.com/TanookiStudios/decky-decomp-buddy.git
