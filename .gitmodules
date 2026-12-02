@@ -398,3 +398,7 @@
 [submodule "plugins/decky-ssh"]
 	path = plugins/decky-ssh
 	url = https://github.com/nicholasyoannou/decky-ssh-switch.git
+[submodule "plugins/steam-diet"]
+	path = plugins/steam-diet
+	url = https://github.com/kwaadrat/steam-diet.git
+	branch = decky-store
