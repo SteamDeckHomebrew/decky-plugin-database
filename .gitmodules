@@ -58,7 +58,7 @@
 	url = https://github.com/jurassicplayer/decky-autoflatpaks.git
 [submodule "plugins/moondeck"]
 	path = plugins/moondeck
-	url = https://github.com/FrogTheFrog/moondeck
+	url = https://github.com/MoonDeckTeam/moondeck
 [submodule "plugins/decky-steamgriddb"]
 	path = plugins/decky-steamgriddb
 	url = https://github.com/SteamGridDB/decky-steamgriddb
@@ -371,6 +371,9 @@
 [submodule "plugins/Deck-Shelves"]
 	path = plugins/Deck-Shelves
 	url = https://github.com/santojon/Deck-Shelves.git
+[submodule "plugins/pixel-buddy"]
+	path = plugins/pixel-buddy
+	url = https://github.com/Phill544/Pixel-Buddy
 [submodule "plugins/varta"]
 	path = plugins/varta
 	url = https://github.com/HARd/varta-decky.git
