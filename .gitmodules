@@ -398,3 +398,6 @@
 [submodule "plugins/decky-ssh"]
 	path = plugins/decky-ssh
 	url = https://github.com/nicholasyoannou/decky-ssh-switch.git
+[submodule "activity"]
+	path = plugins/activity
+	url = git@github.com:o3h3-activity/activity-decky.git
