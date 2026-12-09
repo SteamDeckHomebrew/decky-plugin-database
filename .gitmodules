@@ -134,7 +134,7 @@
 	url = https://github.com/theCapypara/steamdeck-decky-syncthing.git
 [submodule "plugins/sharedeck-y"]
 	path = plugins/sharedeck-y
-	url = git@github.com:davocarli/sharedeck-y.git
+	url = https://github.com/DeckFilter/sharedeck-y.git
 [submodule "plugins/decky-terminal"]
 	path = plugins/decky-terminal
 	url = https://github.com/Alex4386/decky-terminal
