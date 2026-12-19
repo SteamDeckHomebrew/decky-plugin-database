@@ -408,3 +408,6 @@
 [submodule "activity"]
 	path = plugins/activity
 	url = git@github.com:o3h3-activity/activity-decky.git
+[submodule "plugins/decky-netease-music"]
+	path = plugins/decky-netease-music
+	url = https://github.com/fotlim/decky-netease-music
