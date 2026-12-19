@@ -408,3 +408,6 @@
 [submodule "activity"]
 	path = plugins/activity
 	url = git@github.com:o3h3-activity/activity-decky.git
+[submodule "plugins/Completionist"]
+	path = plugins/Completionist
+	url = https://github.com/jparisio/Completionist.git
