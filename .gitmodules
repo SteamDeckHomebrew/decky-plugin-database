@@ -408,3 +408,6 @@
 [submodule "activity"]
 	path = plugins/activity
 	url = git@github.com:o3h3-activity/activity-decky.git
+[submodule "plugins/Lumine-Linux"]
+	path = plugins/Lumine-Linux
+	url = https://github.com/anglesgirl/LumineDecky.git
