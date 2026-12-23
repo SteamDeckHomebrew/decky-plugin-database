@@ -408,3 +408,7 @@
 [submodule "activity"]
 	path = plugins/activity
 	url = git@github.com:o3h3-activity/activity-decky.git
+[submodule "plugins/pk-tags"]
+	path = plugins/pk-tags
+	url = https://github.com/mondary/Linux_PKDeckyPlugins.git
+	branch = pk-tags
