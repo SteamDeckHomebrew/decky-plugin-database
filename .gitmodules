@@ -104,7 +104,8 @@
 	url = https://github.com/lcd1232/gameview-music-deck
 [submodule "plugins/MangoPeel"]
 	path = plugins/MangoPeel
-	url = https://github.com/Gawah/MangoPeel
+	url = https://github.com/honjow/MangoPeel
+	branch = store
 [submodule "plugins/volume-boost"]
 	path = plugins/volume-boost
 	url = https://github.com/saumya-banthia/volume-boost
