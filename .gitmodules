@@ -408,3 +408,6 @@
 [submodule "activity"]
 	path = plugins/activity
 	url = git@github.com:o3h3-activity/activity-decky.git
+[submodule "plugins/DualSenseDoctor"]
+	path = plugins/DualSenseDoctor
+	url = https://github.com/MSPortnov/DualSenseDoctor.git
