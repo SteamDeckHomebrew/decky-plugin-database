@@ -368,9 +368,6 @@
 [submodule "plugins/decky-proton-launch"]
 	path = plugins/decky-proton-launch
 	url = https://github.com/moi952/decky-proton-launch.git
-[submodule "plugins/Deck-Shelves"]
-	path = plugins/Deck-Shelves
-	url = https://github.com/santojon/Deck-Shelves.git
 [submodule "plugins/pixel-buddy"]
 	path = plugins/pixel-buddy
 	url = https://github.com/Phill544/Pixel-Buddy
